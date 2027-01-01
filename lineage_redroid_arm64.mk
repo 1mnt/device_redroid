@@ -23,8 +23,9 @@ $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 PRODUCT_NAME := lineage_redroid_arm64
 PRODUCT_DEVICE := redroid_arm64
 PRODUCT_BRAND := google
-PRODUCT_MODEL := Pixel 8
+PRODUCT_MODEL := Pixel 5
 PRODUCT_MANUFACTURER := Google
+BUILD_FINGERPRINT := google/redfin/redfin:11/RQ3A.211001.001/7641976:user/release-keys
 
 DEVICE_PACKAGE_OVERLAYS := $(LOCAL_PATH)/overlay
 
