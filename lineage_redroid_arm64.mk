@@ -17,6 +17,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
 
 $(call inherit-product, $(LOCAL_PATH)/redroid.mk)
 $(call inherit-product, $(LOCAL_PATH)/redroid_arm64/device.mk)
+WITH_ADB_INSECURE := true
 $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 
 # overrides
@@ -44,4 +45,3 @@ ART_BUILD_TARGET_DEBUG := false
 ART_BUILD_HOST_NDEBUG := true
 ART_BUILD_HOST_DEBUG := false
 
-PRODUCT_PACKAGES += Jelly
