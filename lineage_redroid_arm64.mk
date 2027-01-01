@@ -22,8 +22,9 @@ $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 # overrides
 PRODUCT_NAME := lineage_redroid_arm64
 PRODUCT_DEVICE := redroid_arm64
-PRODUCT_BRAND := redroid
-PRODUCT_MODEL := redroid11_arm64
+PRODUCT_BRAND := google
+PRODUCT_MODEL := Pixel 8
+PRODUCT_MANUFACTURER := Google
 
 DEVICE_PACKAGE_OVERLAYS := $(LOCAL_PATH)/overlay
 
