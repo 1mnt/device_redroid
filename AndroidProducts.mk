@@ -16,9 +16,9 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/redroid_x86_64.mk \
-    $(LOCAL_DIR)/redroid_arm64.mk \
+    $(LOCAL_DIR)/lineage_redroid_arm64.mk \
 
 COMMON_LUNCH_CHOICES := \
 	redroid_x86_64-userdebug \
-	redroid_arm64-userdebug \
+	lineage_redroid_arm64-userdebug \
 
